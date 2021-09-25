@@ -43,6 +43,7 @@
 
             # nano /etc/hostname
             # nano /etc/hosts
+            # systemctl enable usb-tethering.service
             # systemctl enable sshd
     1. Take care of root password
 
