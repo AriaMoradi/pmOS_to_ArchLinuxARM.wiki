@@ -50,5 +50,8 @@
 
     1. (Optional) add a user and configure sudo: https://wiki.archlinux.org/title/users_and_groups
 
+1. umount the partition and wait for sync if necessary 
+
+        $ umount $alarm
 1. Copy contents of `$alarm` over contents of rootfs partition of a sdcard or flash it into your phone. (I haven't figured out a reliable way to do this, do your own research and give back!)
 1. Profit 
